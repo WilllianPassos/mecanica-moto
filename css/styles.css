@@ -57,7 +57,7 @@ textarea {
     object-fit: cover;
     object-position: center center;
     transform: scale(0.90);
-    opacity: .22;
+    opacity: .32;
     filter: brightness(1.15) contrast(1.10) saturate(1.05);
 }
 
@@ -67,13 +67,13 @@ textarea {
     background:
         linear-gradient(
             110deg,
-            rgba(8, 5, 5, .35) 0%,
-            rgba(35, 5, 8, .30) 48%,
-            rgba(70, 5, 12, .40) 100%
+            rgba(20, 5, 5, .35) 50%,
+            rgba(60, 5, 8, .30) 70%,
+            rgba(90, 5, 12, .40) 100%
         ),
         linear-gradient(
             0deg,
-            rgba(8, 5, 5, .55) 0%,
+            rgba(8, 5, 5, .55) 30%,
             transparent 70%
         );
 }
@@ -764,27 +764,19 @@ p {
 .footer-bottom a {
     color: #ddd
 }
-
-.floating-whatsapp {
+.whatsapp-icon {
     position: fixed;
-    right: 25px;
-    bottom: 25px;
-    width: 55px;
-    height: 55px;
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-    background: #20c968;
-    color: #fff;
-    font-size: 26px;
-    box-shadow: 0 8px 28px #20c96855;
-    z-index: 15;
-    transition: transform .25s
-}
+    bottom: 50px;
+    right: 50px;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
 
+}
+/* 
 .floating-whatsapp:hover {
     transform: scale(1.1) rotate(-8deg)
-}
+} */
 
 .reveal {
     opacity: 0;
@@ -989,12 +981,39 @@ p {
         gap: 12px
     }
 
-    .floating-whatsapp {
+    /* .floating-whatsapp {
         right: 16px;
         bottom: 16px;
         width: 51px;
         height: 51px
+    } */
+
+.whatsapp-icon {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    cursor: pointer;
+    z-index: 9999;
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-icon:hover {
+    transform: scale(1.1) rotate(-8deg);
+}
+
+@media (max-width: 680px) {
+    .whatsapp-icon {
+        width: 55px;
+        height: 55px;
+        right: 16px;
+        bottom: 16px;
     }
+}
+
+
 }
 
 @media(prefers-reduced-motion:reduce) {
