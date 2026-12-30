@@ -727,11 +727,6 @@ p {
     margin-top: 20px
 }
 
-.form-feedback {
-    font-size: 9px;
-    color: #888;
-    margin: 13px 0 0
-}
 
 .site-footer {
     padding: 45px max(calc((100% - var(--content))/2), 5%) 20px;
